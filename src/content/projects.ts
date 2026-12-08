@@ -924,7 +924,7 @@ export const projects: Project[] = [
     },
     kind: "software",
     category: "software",
-    status: "live",
+    status: "in-development",
     featured: false,
     started: "2026-06",
     stack: ["React 19", "Vite", "TypeScript", "Tailwind CSS v4", "Framer Motion"],
@@ -935,11 +935,6 @@ export const projects: Project[] = [
     },
     links: [
       { label: SOURCE_LABEL, href: "https://github.com/Kelvis123456/recetas-app", icon: "github" },
-      {
-        label: { en: "Open the live app", es: "Abrir la app en vivo" },
-        href: "https://recetas-app.vercel.app",
-        icon: "external",
-      },
     ],
     gallery: ["/images/recetas-app/home.png"],
     galleryAlt: {
@@ -1043,7 +1038,7 @@ export const projects: Project[] = [
     },
     kind: "software",
     category: "software",
-    status: "live",
+    status: "in-development",
     featured: false,
     started: "2026-08",
     stack: ["Python", "React 19", "TypeScript", "Vite"],
@@ -1062,11 +1057,6 @@ export const projects: Project[] = [
     },
     links: [
       { label: SOURCE_LABEL, href: "https://github.com/Kelvis123456/pc-marketplace", icon: "github" },
-      {
-        label: { en: "Open the live app", es: "Abrir la app en vivo" },
-        href: "https://pc-marketplace.vercel.app",
-        icon: "external",
-      },
     ],
     gallery: ["/images/pc-marketplace/catalog.png"],
     galleryAlt: {
@@ -1088,7 +1078,7 @@ export const projects: Project[] = [
     },
     kind: "software",
     category: "game",
-    status: "live",
+    status: "in-development",
     featured: false,
     started: "2026-07",
     stack: ["Unity 6", "C#", "Netcode for GameObjects", "Unity Relay"],
@@ -1122,7 +1112,6 @@ export const projects: Project[] = [
     metrics: [{ label: { en: "C# scripts", es: "Scripts C#" }, value: "50" }],
     links: [
       { label: SOURCE_LABEL, href: "https://github.com/Kelvis123456/connect5", icon: "github" },
-      { label: { en: "Play it", es: "Jugar" }, href: "https://connect5.vercel.app", icon: "external" },
     ],
     gallery: ["/images/connect5/lobby.png", "/images/connect5/gameplay.png"],
     galleryAlt: {
